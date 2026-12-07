@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murala Beauty - Beranda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#FFF8F5] text-[#604744] font-['DM_Sans'] scroll-smooth overflow-x-hidden">
+
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 bg-[#FFF9F6]/95 backdrop-blur-md border-b border-[#F1DCD6]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#F8DCD7] flex items-center justify-center text-2xl sm:text-3xl text-[#C98789]">✿</div>
+            <div>
+                <h1 class="text-xl sm:text-2xl font-bold leading-none">muralabeauty.</h1>
+                <p class="text-[7px] sm:text-[8px] tracking-[3px] sm:tracking-[4px] text-[#D99A9B] mt-1">BEAUTY IN EVERY DETAIL</p>
+            </div>
+        </a>
+
+        <!-- Menu Laptop & Tablet Besar -->
+        <div class="hidden lg:flex items-center gap-6 text-sm">
+            <a href="index.html" class="text-[#C98789] font-medium">Beranda</a>
+            <a href="keunggulan.html" class="hover:text-[#C98789] transition">Keunggulan</a>
+            <a href="produk.html" class="hover:text-[#C98789] transition">Produk</a>
+            <a href="ulasan.html" class="hover:text-[#C98789] transition">Ulasan</a>
+            <a href="tentang.html" class="hover:text-[#C98789] transition">Tentang Kami</a>
+            <a href="kontak.html" class="bg-[#C98789] text-white px-5 py-3 rounded-full hover:bg-[#b57375] transition">Hubungi Kami ↗</a>
+        </div>
+
+        <!-- Tombol Menu HP & Tablet Kecil -->
+        <button id="menu-btn" class="lg:hidden p-2 rounded-xl border border-[#F1DCD6] text-[#C98789] focus:outline-none" aria-label="Buka Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#FFF9F6] border-t border-[#F1DCD6] px-6 py-5 space-y-4 text-sm shadow-lg">
+        <a href="index.html" class="block text-[#C98789] font-medium">Beranda</a>
+        <a href="keunggulan.html" class="block hover:text-[#C98789]">Keunggulan</a>
+        <a href="produk.html" class="block hover:text-[#C98789]">Produk</a>
+        <a href="ulasan.html" class="block hover:text-[#C98789]">Ulasan</a>
+        <a href="tentang.html" class="block hover:text-[#C98789]">Tentang Kami</a>
+        <a href="kontak.html" class="inline-block w-full text-center bg-[#C98789] text-white px-5 py-3 rounded-full mt-2">Hubungi Kami ↗</a>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-br from-[#F8DCD7] via-[#FFF1EE] to-[#FCE3DF]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12 items-center">
+            <!-- Kolom Kiri (Teks) -->
+            <div class="text-center md:text-left">
+                <p class="tracking-[3px] sm:tracking-[4px] text-[10px] sm:text-xs text-[#D99A9B] mb-4 sm:mb-6">✿ SELAMAT DATANG DI MURALA BEAUTY</p>
+                <h2 class="font-['Playfair_Display'] text-4xl sm:text-5xl lg:text-7xl leading-tight mb-5 sm:mb-7">
+                    Kecantikan adalah <span class="italic text-[#D99A9B]">Seni.</span>
+                </h2>
+                <p class="text-[#80615E] text-sm sm:text-base leading-7 sm:leading-8 mb-7 sm:mb-8 max-w-lg mx-auto md:mx-0">
+                    Temukan berbagai pilihan produk perawatan wajah dan tata rias dengan sentuhan keindahan dalam setiap detailnya. Karena setiap orang memiliki kecantikan yang istimewa.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-3 sm:gap-4">
+                    <a href="produk.html" class="bg-[#C98789] text-white text-sm sm:text-base px-6 sm:px-8 py-3.5 sm:py-4 rounded-full shadow-md hover:bg-[#b57375] transition">Lihat Koleksi ↗</a>
+                    <a href="tentang.html" class="border border-[#D99A9B] text-sm sm:text-base px-6 sm:px-8 py-3.5 sm:py-4 rounded-full hover:bg-[#F8DCD7]/50 transition">Tentang Kami</a>
+                </div>
+                <div class="flex justify-center md:justify-start gap-8 sm:gap-10 mt-10 sm:mt-12">
+                    <div>
+                        <p class="text-2xl sm:text-3xl text-[#D99A9B]">♡</p>
+                        <p class="text-xs mt-1">Cinta Diri</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl text-[#D99A9B]">✿</p>
+                        <p class="text-xs mt-1">Perawatan Diri</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl text-[#D99A9B]">✧</p>
+                        <p class="text-xs mt-1">Percaya Diri</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan (Gambar) -->
+            <div class="relative mt-4 md:mt-0 pb-6 md:pb-0">
+                <img src="assets/images/katalog2.jpeg" alt="Koleksi Murala Beauty" class="w-full h-[360px] sm:h-[430px] lg:h-[470px] object-cover rounded-t-[160px] sm:rounded-t-[220px] rounded-b-3xl shadow-xl">
+                <div class="absolute top-4 right-4 sm:top-5 sm:right-5 bg-[#FFFAF7] px-4 py-2 sm:px-5 sm:py-3 rounded-full shadow-md text-xs sm:text-sm">
+                    ✨ Beauty & Self Care
+                </div>
+                <div class="absolute bottom-0 left-3 sm:-bottom-6 sm:-left-5 bg-[#FFFAF7] rounded-2xl p-4 sm:p-5 shadow-lg max-w-[200px] sm:max-w-none">
+                    <p class="text-2xl sm:text-3xl text-[#D99A9B]">♡</p>
+                    <h3 class="text-base sm:text-xl font-medium">Sayangi Dirimu</h3>
+                    <p class="text-[11px] sm:text-xs text-[#B18F8C]">Setiap hari adalah istimewa.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Strip -->
+    <div class="bg-[#C98789] text-white py-4 sm:py-5 px-4">
+        <div class="max-w-7xl mx-auto flex justify-center flex-wrap gap-4 sm:gap-8 text-[10px] sm:text-xs tracking-[2px] sm:tracking-[3px] text-center">
+            <span>✿ CINTAI DIRIMU</span>
+            <span>✧ TEMUKAN KECANTIKANMU</span>
+            <span>♡ TAMPIL PERCAYA DIRI</span>
+            <span>✿ RAWAT DIRIMU</span>
+        </div>
+    </div>
+
+    <!-- Filosofi Section -->
+    <div class="py-14 sm:py-20 bg-[#FFFAF7]">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+            <p class="text-[10px] sm:text-xs tracking-[4px] text-[#D99A9B] mb-4 sm:mb-5">FILOSOFI KAMI</p>
+            <h2 class="font-['Playfair_Display'] text-2xl sm:text-3xl md:text-5xl leading-relaxed">
+                "Kecantikan bukan tentang menjadi sempurna, melainkan tentang <span class="italic text-[#D99A9B]">menjadi diri sendiri.</span>"
+            </h2>
+            <p class="text-[#987977] mt-5 sm:mt-6 text-xs sm:text-sm">Rawat dirimu, cintai dirimu, dan pancarkan keindahanmu.</p>
+        </div>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-[#B9787B] text-white pt-12 pb-7">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 sm:gap-10 pb-10">
+            <div>
+                <h2 class="text-2xl font-bold">muralabeauty.</h2>
+                <p class="text-[8px] tracking-[3px] text-[#F6D1CC] mt-1">BEAUTY IN EVERY DETAIL</p>
+                <p class="text-sm text-white/80 leading-7 mt-4 sm:mt-5">Temukan kecantikanmu, hargai keunikanmu, dan jadilah percaya diri setiap hari.</p>
+            </div>
+            <div>
+                <h3 class="text-lg sm:text-xl font-medium mb-4 sm:mb-5">Tautan Cepat</h3>
+                <div class="grid grid-cols-2 sm:flex sm:flex-col gap-3 text-sm">
+                    <a href="index.html" class="hover:underline">Beranda</a>
+                    <a href="keunggulan.html" class="hover:underline">Keunggulan</a>
+                    <a href="produk.html" class="hover:underline">Produk</a>
+                    <a href="ulasan.html" class="hover:underline">Ulasan</a>
+                    <a href="tentang.html" class="hover:underline">Tentang Kami</a>
+                    <a href="kontak.html" class="hover:underline">Kontak</a>
+                </div>
+            </div>
+            <div class="sm:col-span-2 md:col-span-1">
+                <h3 class="text-lg sm:text-xl font-medium mb-4 sm:mb-5">Tetap Percaya Diri</h3>
+                <p class="text-sm text-white/80 leading-7">Terima kasih telah mengunjungi Murala Beauty. Jangan lupa untuk selalu mencintai dan merawat dirimu.</p>
+                <p class="text-2xl sm:text-3xl mt-4 sm:mt-5 text-[#F6D1CC]">♡ ✿ ✧</p>
+            </div>
+        </div>
+        <div class="border-t border-white/30 pt-6 text-center">
+            <p class="text-xs text-white/80">© 2026 Murala Beauty. Seluruh Hak Dilindungi.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Script Toggle Menu Mobile -->
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulasan - Murala Beauty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#FFF8F5] text-[#604744] font-['DM_Sans'] min-w-[1024px]">
+
+<nav class="sticky top-0 z-50 bg-[#FFF9F6]/95 backdrop-blur-md border-b border-[#F1DCD6]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-[#F8DCD7] flex items-center justify-center text-3xl text-[#C98789]">✿</div>
+            <div><h1 class="text-2xl font-bold">muralabeauty.</h1><p class="text-[8px] tracking-[4px] text-[#D99A9B]">BEAUTY IN EVERY DETAIL</p></div>
+        </a>
+        <div class="flex items-center gap-6 text-sm">
+            <a href="index.html">Beranda</a>
+            <a href="keunggulan.html">Keunggulan</a>
+            <a href="produk.html">Produk</a>
+            <a href="ulasan.html" class="text-[#C98789]">Ulasan</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html" class="bg-[#C98789] text-white px-5 py-3 rounded-full">Hubungi Kami ↗</a>
+        </div>
+    </div>
+</nav>
+
+<main class="py-20 bg-[#FFFAF7]">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-14">
+            <p class="text-xs tracking-[4px] text-[#D99A9B] mb-3">CERITA PELANGGAN</p>
+            <h2 class="font-['Playfair_Display'] text-5xl">Ulasan Pelanggan</h2>
+            <p class="text-sm text-[#987977] mt-4">Setiap pengalaman dan pendapat sangat berarti bagi kami.</p>
+        </div>
+
+        <!-- Container Daftar Ulasan -->
+        <div id="daftar-ulasan" class="grid grid-cols-3 gap-7">
+            <div class="bg-[#FCE8E4] p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <p class="text-[#D99A9B] text-xl mb-4">★★★★★</p>
+                    <p class="text-[#80615E] leading-7 text-sm">"Produknya menarik dan tampilannya cantik. Pelayanannya juga ramah!"</p>
+                </div>
+                <div class="mt-7 border-t border-[#EBCBC5] pt-5">
+                    <h3 class="font-semibold">Alya</h3>
+                    <p class="text-xs text-[#B18F8C]">Pelanggan</p>
+                </div>
+            </div>
+
+            <div class="bg-[#FCE3DF] p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <p class="text-[#D99A9B] text-xl mb-4">★★★★★</p>
+                    <p class="text-[#80615E] leading-7 text-sm">"Suka banget sama pilihan produknya. Desain tokonya juga menarik dan nyaman dilihat!"</p>
+                </div>
+                <div class="mt-7 border-t border-[#EBCBC5] pt-5">
+                    <h3 class="font-semibold">Restu</h3>
+                    <p class="text-xs text-[#B18F8C]">Pelanggan</p>
+                </div>
+            </div>
+
+            <div class="bg-[#F8E2DF] p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <p class="text-[#D99A9B] text-xl mb-4">★★★★★</p>
+                    <p class="text-[#80615E] leading-7 text-sm">"Informasi produknya mudah dipahami dan proses bertanya juga sangat mudah!"</p>
+                </div>
+                <div class="mt-7 border-t border-[#EBCBC5] pt-5">
+                    <h3 class="font-semibold">Raysa</h3>
+                    <p class="text-xs text-[#B18F8C]">Pelanggan</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-2xl mx-auto mt-16 bg-[#FFF1EE] rounded-3xl p-10">
+            <div class="text-center mb-8">
+                <h3 class="font-['Playfair_Display'] text-3xl">Bagikan Pengalamanmu ♡</h3>
+                <p class="text-sm text-[#987977] mt-2">Kami ingin mengetahui pendapatmu tentang Murala Beauty.</p>
+            </div>
+
+            <form id="form-ulasan" class="space-y-5">
+                <div>
+                    <label class="block text-sm mb-2">Nama Lengkap</label>
+                    <input type="text" id="input-nama" placeholder="Masukkan nama kamu" required class="w-full p-4 rounded-xl border border-[#EBCBC5] bg-white outline-none focus:border-[#C98789]">
+                </div>
+
+                <div>
+                    <label class="block text-sm mb-2">Penilaian</label>
+                    <select id="input-rating" class="w-full p-4 rounded-xl border border-[#EBCBC5] bg-white outline-none">
+                        <option value="★★★★★">★★★★★ - Sangat Baik</option>
+                        <option value="★★★★">★★★★ - Baik</option>
+                        <option value="★★★">★★★ - Cukup Baik</option>
+                        <option value="★★">★★ - Kurang</option>
+                        <option value="★">★ - Sangat Kurang</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm mb-2">Tulis Ulasan</label>
+                    <textarea id="input-komentar" rows="4" placeholder="Tuliskan pengalamanmu..." required class="w-full p-4 rounded-xl border border-[#EBCBC5] bg-white outline-none focus:border-[#C98789]"></textarea>
+                </div>
+
+                <p id="pesan-sukses" class="hidden text-xs text-[#C98789] font-semibold">✓ Terima kasih! Ulasanmu berhasil ditambahkan di atas.</p>
+
+                <button type="submit" class="bg-[#C98789] text-white w-full py-4 rounded-full hover:bg-[#B9787B] transition">
+                    Kirim Ulasan ♡
+                </button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-[#B9787B] text-white pt-12 pb-7">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-3 gap-10 pb-10">
+            <div><h2 class="text-2xl font-bold">muralabeauty.</h2><p class="text-sm mt-5 leading-7">Temukan kecantikanmu, hargai keunikanmu, dan jadilah percaya diri setiap hari.</p></div>
+            <div><h3 class="text-xl mb-5">Tautan Cepat</h3><div class="flex flex-col gap-3 text-sm"><a href="index.html">Beranda</a><a href="keunggulan.html">Keunggulan</a><a href="produk.html">Produk</a><a href="ulasan.html">Ulasan</a><a href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a></div></div>
+            <div><h3 class="text-xl mb-5">Tetap Percaya Diri</h3><p class="text-sm leading-7">Terima kasih telah mengunjungi Murala Beauty. Jangan lupa untuk selalu mencintai dan merawat dirimu.</p><p class="text-3xl mt-5">♡ ✿ ✧</p></div>
+        </div>
+        <div class="border-t border-white/30 pt-6 text-center"><p class="text-xs">© 2026 Murala Beauty. Seluruh Hak Dilindungi.</p></div>
+    </div>
+</footer>
+
+<script>
+    const formUlasan = document.getElementById('form-ulasan');
+    const daftarUlasan = document.getElementById('daftar-ulasan');
+    const pesanSukses = document.getElementById('pesan-sukses');
+    const warnaKartu = ['bg-[#FCE8E4]', 'bg-[#FCE3DF]', 'bg-[#F8E2DF]'];
+
+    // Fungsi untuk menampilkan kartu ulasan ke halaman
+    function tambahKartuUlasan(nama, rating, komentar, indexWarna) {
+        const kartuBaru = document.createElement('div');
+        const warna = warnaKartu[indexWarna % warnaKartu.length];
+        kartuBaru.className = `${warna} p-8 rounded-3xl flex flex-col justify-between transition-all duration-300`;
+
+        const bagianAtas = document.createElement('div');
+        const bintangEl = document.createElement('p');
+        bintangEl.className = 'text-[#D99A9B] text-xl mb-4';
+        bintangEl.textContent = rating;
+
+        const teksEl = document.createElement('p');
+        teksEl.className = 'text-[#80615E] leading-7 text-sm';
+        teksEl.textContent = `"${komentar}"`;
+
+        bagianAtas.appendChild(bintangEl);
+        bagianAtas.appendChild(teksEl);
+
+        const bagianBawah = document.createElement('div');
+        bagianBawah.className = 'mt-7 border-t border-[#EBCBC5] pt-5';
+
+        const namaEl = document.createElement('h3');
+        namaEl.className = 'font-semibold';
+        namaEl.textContent = nama;
+
+        const labelEl = document.createElement('p');
+        labelEl.className = 'text-xs text-[#B18F8C]';
+        labelEl.textContent = 'Pelanggan';
+
+        
+
+        bagianBawah.appendChild(namaEl);
+        bagianBawah.appendChild(labelEl);
+
+        kartuBaru.appendChild(bagianAtas);
+        kartuBaru.appendChild(bagianBawah);
+
+        daftarUlasan.appendChild(kartuBaru);
+    }
+
+    // Muat ulasan tersimpan dari localStorage saat halaman dibuka
+    const ulasanTersimpan = JSON.parse(localStorage.getItem('murala_ulasan')) || [];
+    ulasanTersimpan.forEach((item, index) => {
+        tambahKartuUlasan(item.nama, item.rating, item.komentar, index);
+    });
+
+    // Tangani pengiriman form
+    formUlasan.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const nama = document.getElementById('input-nama').value.trim();
+        const rating = document.getElementById('input-rating').value;
+        const komentar = document.getElementById('input-komentar').value.trim();
+
+        if (!nama || !komentar) return;
+
+        // Simpan ke localStorage agar tidak hilang saat di-refresh
+        ulasanTersimpan.push({ nama, rating, komentar });
+        localStorage.setItem('murala_ulasan', JSON.stringify(ulasanTersimpan));
+
+        // Tampilkan langsung di halaman
+        tambahKartuUlasan(nama, rating, komentar, ulasanTersimpan.length - 1);
+
+        // Reset formulir & tampilkan notifikasi
+        formUlasan.reset();
+        pesanSukses.classList.remove('hidden');
+
+        // Scroll otomatis ke daftar ulasan agar ulasan baru langsung terlihat
+        daftarUlasan.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+</script>
+
+</body>
+</html>
